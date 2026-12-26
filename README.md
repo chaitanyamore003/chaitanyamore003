@@ -1,131 +1,52 @@
-<h1 align="center">Hi 👋, I'm Chaitanya More</h1>
-
-<h3 align="center">
-Full-Stack Developer • MERN • Spring Boot • DSA Enthusiast
-</h3>
+<h1 align="center">Chaitanya More</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=24&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Full-Stack+Developer;MERN+Stack+%7C+Spring+Boot;Building+Scalable+Web+Applications;Data+Structures+%26+Algorithms;Open+to+Learning+and+Building" alt="Typing SVG" />
-</p>
-
----
-
-# 👨‍💻 About Me
-
-- 🎓 B.Tech Information Technology student at **D. Y. Patil University, Pune**
-- 📈 Current CGPA: **8.56 / 10**
-- 💻 Passionate about Full-Stack Development and Backend Engineering
-- 🚀 Skilled in **MERN Stack** and currently learning **Spring Boot**
-- 🧠 Solved **220+ Data Structures & Algorithms** problems on LeetCode
-- 🌱 Currently exploring **System Design**, **Backend Architecture**, and **Cloud Technologies**
-- ⚡ I enjoy building scalable applications with clean architecture and intuitive user experiences.
-
----
-
-# 🛠️ Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,react,tailwind,redux,vite,nodejs,express,spring,mongodb,mysql,git,github,vscode,postman,npm&perline=10" />
-</p>
-
----
-
-# 🚀 Featured Projects
-
-## 🚀 Task Flow
-
-**React • Tailwind CSS • Node.js • Express.js • MongoDB • Express Session**
-
-- Built a modern productivity workspace inspired by Notion and TickTick.
-- Implemented secure session-based authentication with Express Session.
-- Developed reusable React components using Context API and Custom Hooks.
-- Built REST APIs, dashboard analytics, dark mode, and responsive UI.
-
----
-
-## 💳 Ledger Flow
-
-**Node.js • Express.js • MongoDB • JWT • Nodemailer**
-
-- Developed a secure banking backend with modular architecture.
-- Implemented JWT authentication, refresh token rotation, and session management.
-- Integrated email verification and secure transaction workflows.
-
----
-
-## 🏠 Airbnb Clone
-
-**Node.js • Express.js • MongoDB • EJS • Bootstrap**
-
-- Built a complete property listing platform following MVC architecture.
-- Implemented CRUD operations, authentication, and REST APIs.
-- Designed a responsive UI for seamless property management.
-
----
-
-## 🎮 2048 Game
-
-**HTML • CSS • JavaScript**
-
-- Developed a browser-based implementation of the 2048 puzzle game.
-- Implemented tile merge mechanics, score tracking, and game state management.
-- Added responsive design with smooth gameplay animations.
-
----
-
-# 🏆 Achievements
-
-- 💯 Solved **220+ DSA Problems** on LeetCode.
-- 🎓 Maintaining a **8.56 CGPA** in B.Tech Information Technology.
-- 👨‍💼 Serving as **Training & Placement Coordinator** for **200+ students**.
-- 🚀 Built multiple full-stack web applications using MERN and Java.
-
----
-
-# 🌱 Currently Learning
-
-- 🌿 Spring Boot
-- 🏗️ System Design Fundamentals
-- ☁️ Cloud Fundamentals
-- ⚡ Scalable Backend Development
-
----
-
-# 🤝 Let's Connect
-
-<p align="center">
-<a href="https://github.com/chaitanyamore003">
-<img src="https://skillicons.dev/icons?i=github" width="45"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/chaitanya-more-472203244/">
-<img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:chaitanyamore003@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" width="45"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://leetcode.com/u/chaitanyamore003/">
-<img src="https://assets.leetcode.com/static_assets/public/icons/favicon-96x96.png" width="42"/>
-</a>
-</p>
-
----
-
-<p align="center">
-<i>"First, solve the problem. Then, write the code."</i><br>
-<b>— John Johnson</b>
+  <strong>Full-stack developer with a focus on backend engineering</strong><br>
+  Pune, India &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/chaitanya-more-472203244/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:chaitanyamore003@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/chaitanyamore003/">LeetCode</a> &nbsp;·&nbsp;
+  <a href="https://github.com/chaitanyamore003?tab=repositories">Repositories</a>
 </p>
 
 <p align="center">
-⭐ Thanks for stopping by! If you find my work interesting, consider starring a repository or connecting with me.
+  <img src="https://skillicons.dev/icons?i=js,nodejs,express,react,postgres,mongodb,java,cpp" width="344" alt="JavaScript, Node.js, Express, React, PostgreSQL, MongoDB, Java and C++">
 </p>
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=chaitanyamore003&label=Profile%20Views&color=0e75b6&style=flat"/>
-</p>
+I build **REST APIs with Node.js and Express** and **web apps with React**. My favorite backend problems start with a second request, like two people trying to book the same slot or a client retrying a transfer after a timeout.
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0066FF&height=130&section=footer"/>
-</p>
+## Inside [Blissora](https://github.com/chaitanyamore003/Blissora-Full-Stack-Salon-Appointment-Booking-System)'s booking API
+
+**A haircut ends at 10:45. Who's free?** The customer can start another service right away. The stylist needs 15 minutes for cleanup, so their next booking can start at 11:00.
+
+Here's a simplified version of the overlap check for two appointments on the same day.
+
+```js
+const overlaps = ([start, end], [from, to]) =>
+  start < to && from < end
+
+const next = ["10:45", "11:15"]
+overlaps(["10:00", "10:45"], next) // false — customer
+overlaps(["10:00", "11:00"], next) // true  — stylist
+```
+
+The API locks the customer and staff rows, then rechecks both schedules inside a **TiDB transaction**. If the slot is already taken, it returns `409 Conflict`.
+
+[Read the booking logic](https://github.com/chaitanyamore003/Blissora-Full-Stack-Salon-Appointment-Booking-System/blob/8b789b10e79d04870683d193c9d1ac7f25d6eb92/backend/src/services/appointment.service.js#L385-L504) · [Try Blissora](https://blissora-salon-appointment.vercel.app/)
+
+## More projects
+
+| Project | What I built |
+| --- | --- |
+| **[Ledger Pro](https://github.com/chaitanyamore003/Ledger-Pro)** · [Demo](https://ledger-pro-eta.vercel.app/) | A double-entry ledger that records both sides of a transfer in one MongoDB transaction. An idempotency key protects against duplicate transfers on retry. |
+| **[TaskForge API](https://github.com/chaitanyamore003/taskforge-api)** | A task management API I built at **Axionix Technologies** as a backend intern. It checks project membership and roles using Prisma and PostgreSQL. |
+| **[Task Flow](https://github.com/chaitanyamore003/Todo-App-Using-MERN-Stack)** · [Demo](https://todo-app-using-mern-stack-five.vercel.app/) | A MERN workspace with session-based authentication. The focus timer keeps running while you switch between tasks and notes. |
+| **[Said Hi](https://github.com/chaitanyamore003/said-hi-ai-chat-app)** | Direct and group chat with Socket.IO, media sharing and automated message archiving. |
+
+Earlier work includes an [Airbnb clone](https://github.com/chaitanyamore003/Airbnb-Clone-using-Nodejs-and-MongoDB) built with Express and EJS, and [2048](https://github.com/chaitanyamore003/2048-game) in vanilla JavaScript.
+
+## Beyond the projects
+
+- I've solved [**330+ problems on LeetCode**](https://leetcode.com/u/chaitanyamore003/), mostly in **C++**. [Browse my solutions](https://github.com/chaitanyamore003/Leetcode-Solutions).
+- I'm learning **[Spring Boot](https://github.com/chaitanyamore003/Spring-Boot-Projects)** and studying system design and cloud fundamentals.
+- I'm a **B.Tech IT student** at D. Y. Patil University, Pune (**8.56/10 CGPA**) and the **Training & Placement Coordinator** for **200+ students**.
