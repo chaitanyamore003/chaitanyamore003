@@ -1,8 +1,12 @@
-<h1 align="center">Chaitanya More</h1>
+<p align="center">
+  <img src="./chaitanya.svg" width="580" alt="Chaitanya More">
+  <br>
+  <b>Full-stack developer &nbsp;·&nbsp; Backend Developer Intern at Axionix Technologies</b>
+  <br>
+  <samp>Pune, India &nbsp;/&nbsp; B.Tech IT ’27 &nbsp;/&nbsp; open to backend &amp; full-stack roles</samp>
+</p>
 
 <p align="center">
-  <strong>Full-stack developer with a focus on backend engineering</strong><br>
-  Pune, India &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/chaitanya-more-472203244/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:chaitanyamore003@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://leetcode.com/u/chaitanyamore003/">LeetCode</a> &nbsp;·&nbsp;
@@ -10,43 +14,74 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,express,react,postgres,mongodb,java,cpp" width="344" alt="JavaScript, Node.js, Express, React, PostgreSQL, MongoDB, Java and C++">
+  <i>My favourite testing tool is a second browser tab.</i>
 </p>
 
-I build **REST APIs with Node.js and Express** and **web apps with React**. My favorite backend problems start with a second request, like two people trying to book the same slot or a client retrying a transfer after a timeout.
+## Selected work
 
-## Inside [Blissora](https://github.com/chaitanyamore003/Blissora-Full-Stack-Salon-Appointment-Booking-System)'s booking API
+<samp>01 &nbsp; / &nbsp; BOOKING SYSTEMS</samp>
 
-**A haircut ends at 10:45. Who's free?** The customer can start another service right away. The stylist needs 15 minutes for cleanup, so their next booking can start at 11:00.
+### Blissora
 
-Here's a simplified version of the overlap check for two appointments on the same day.
+I built a salon booking app where customers can choose a stylist, reserve a time and pay through Razorpay in test mode. I ran over 150 checks on scheduling and availability alone.
 
-```js
-const overlaps = ([start, end], [from, to]) =>
-  start < to && from < end
+**Two tabs can both be right about a slot being free.** Only one should get to book it.
 
-const next = ["10:45", "11:15"]
-overlaps(["10:00", "10:45"], next) // false — customer
-overlaps(["10:00", "11:00"], next) // true  — stylist
+```diff
+  10:30 slot  /  same stylist
++ Tab A       /  held for payment
+- Tab B       /  409 Conflict
 ```
 
-The API locks the customer and staff rows, then rechecks both schedules inside a **TiDB transaction**. If the slot is already taken, it returns `409 Conflict`.
+The API locks the customer and stylist rows, then checks both schedules again inside a TiDB transaction. If the first customer leaves checkout, the hold expires after 15 minutes or at the appointment time, whichever comes first.
 
-[Read the booking logic](https://github.com/chaitanyamore003/Blissora-Full-Stack-Salon-Appointment-Booking-System/blob/8b789b10e79d04870683d193c9d1ac7f25d6eb92/backend/src/services/appointment.service.js#L385-L504) · [Try Blissora](https://blissora-salon-appointment.vercel.app/)
+[Read the booking logic ↗](https://github.com/chaitanyamore003/Blissora-Full-Stack-Salon-Appointment-Booking-System/blob/8b789b10e79d04870683d193c9d1ac7f25d6eb92/backend/src/services/appointment.service.js#L385-L504) &nbsp; · &nbsp; [Repository](https://github.com/chaitanyamore003/Blissora-Full-Stack-Salon-Appointment-Booking-System) &nbsp; · &nbsp; [Live demo](https://blissora-salon-appointment.vercel.app/)
 
-## More projects
+---
 
-| Project | What I built |
-| --- | --- |
-| **[Ledger Pro](https://github.com/chaitanyamore003/Ledger-Pro)** · [Demo](https://ledger-pro-eta.vercel.app/) | A double-entry ledger that records both sides of a transfer in one MongoDB transaction. An idempotency key protects against duplicate transfers on retry. |
-| **[TaskForge API](https://github.com/chaitanyamore003/taskforge-api)** | A task management API I built at **Axionix Technologies** as a backend intern. It checks project membership and roles using Prisma and PostgreSQL. |
-| **[Task Flow](https://github.com/chaitanyamore003/Todo-App-Using-MERN-Stack)** · [Demo](https://todo-app-using-mern-stack-five.vercel.app/) | A MERN workspace with session-based authentication. The focus timer keeps running while you switch between tasks and notes. |
-| **[Said Hi](https://github.com/chaitanyamore003/said-hi-ai-chat-app)** | Direct and group chat with Socket.IO, media sharing and automated message archiving. |
+<samp>02 &nbsp; / &nbsp; TRANSACTIONS</samp>
 
-Earlier work includes an [Airbnb clone](https://github.com/chaitanyamore003/Airbnb-Clone-using-Nodejs-and-MongoDB) built with Express and EJS, and [2048](https://github.com/chaitanyamore003/2048-game) in vanilla JavaScript.
+### Ledger Pro
 
-## Beyond the projects
+A transfer goes through, but the connection drops before you see the confirmation. **What happens when you hit retry?**
 
-- I've solved [**330+ problems on LeetCode**](https://leetcode.com/u/chaitanyamore003/), mostly in **C++**. [Browse my solutions](https://github.com/chaitanyamore003/Leetcode-Solutions).
-- I'm learning **[Spring Boot](https://github.com/chaitanyamore003/Spring-Boot-Projects)** and studying system design and cloud fundamentals.
-- I'm a **B.Tech IT student** at D. Y. Patil University, Pune (**8.56/10 CGPA**) and the **Training & Placement Coordinator** for **200+ students**.
+I use an idempotency key to recognise a retry and prevent a second transfer. A single MongoDB transaction records both the debit and the credit.
+
+[Repository ↗](https://github.com/chaitanyamore003/Ledger-Pro) &nbsp; · &nbsp; [Live demo](https://ledger-pro-eta.vercel.app/)
+
+---
+
+<samp>03 &nbsp; / &nbsp; BACKEND INTERNSHIP</samp>
+
+### TaskForge &nbsp; · &nbsp; Axionix Technologies
+
+I built a task management API with Node.js, Express, Prisma and PostgreSQL. I wrote the project membership and role checks, then added filtering, pagination and reports grouped by task status and priority.
+
+[Explore the API ↗](https://github.com/chaitanyamore003/taskforge-api)
+
+## Project index
+
+**[Said Hi](https://github.com/chaitanyamore003/said-hi-ai-chat-app)** &nbsp; / &nbsp; Direct and group chat with Socket.IO, message archiving and AI-assisted replies. [Demo ↗](https://said-hi-ai-powered-group-chat.vercel.app/)
+
+**[Task Flow](https://github.com/chaitanyamore003/Todo-App-Using-MERN-Stack)** &nbsp; / &nbsp; A React workspace that keeps your focus timer running as you switch between tasks and notes. [Demo ↗](https://todo-app-using-mern-stack-five.vercel.app/)
+
+**[ExpenseFlow](https://github.com/chaitanyamore003/ExpenseFlow---AI-Powered-Expense-Tracker)** &nbsp; / &nbsp; Gemini categorises transactions for spending reports. Cashfree handles subscriptions. [Demo ↗](https://frontend-seven-dusky-4x47zr7zuo.vercel.app/)
+
+**[Rate It](https://github.com/chaitanyamore003/Rate-It--Online-Rating-Platform)** &nbsp; / &nbsp; A PostgreSQL constraint limits each customer to one rating per store. [Demo ↗](https://rate-it-online-rating-platform.vercel.app/)
+
+<details>
+<summary>Earlier work</summary>
+
+I built an [Airbnb clone](https://github.com/chaitanyamore003/Airbnb-Clone-using-Nodejs-and-MongoDB) with Express, EJS and MongoDB, and wrote the tile-merging logic for [2048](https://github.com/chaitanyamore003/2048-game) in vanilla JavaScript.
+
+</details>
+
+## Beyond the code
+
+I study Information Technology at **D. Y. Patil University, Pune** (8.56/10 CGPA). As Training & Placement Coordinator, I help **200+ students** navigate recruitment across **15+ companies**.
+
+I’m learning [Spring Boot](https://github.com/chaitanyamore003/Spring-Boot-Projects) and studying system design. Most of my [algorithm practice](https://github.com/chaitanyamore003/Leetcode-Solutions) is in C++.
+
+<p align="center">
+  <samp><a href="https://leetcode.com/u/chaitanyamore003/">LeetCode ↗</a> &nbsp; / &nbsp; 336 solved &nbsp; / &nbsp; 82-day best streak</samp>
+</p>
