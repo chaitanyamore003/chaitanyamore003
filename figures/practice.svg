@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="171" viewBox="0 0 864 171" role="img" aria-labelledby="title desc">
+<title id="title">LeetCode</title><desc id="desc">336 problems solved. 189 easy, 137 medium and 10 hard. Longest streak of 82 days and a contest rating of 1,400.</desc>
+<style>
+:root{--ink:#f0f5fa;--body:#c4d0dd;--mute:#a2b0c4;--paper:#111722;--box:#182331;--edge:#334050;--fine:#465364;--aqua:#88efe7;--honey:#ffda88;--red:#ff967f;--shadow:#0a0d14}
+@media (prefers-color-scheme:light){
+:root{--ink:#191d32;--body:#38455b;--mute:#465873;--paper:#f6f8fc;--box:#ffffff;--edge:#c8d2e2;--fine:#95a6bb;--aqua:#05746e;--honey:#975b0b;--red:#bb4035;--shadow:#a5afbf}}
+text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--ink)}
+.name{font-weight:750;font-size:55px;letter-spacing:-2px}
+.hook{font-size:26px;font-weight:500;fill:var(--body);letter-spacing:-.4px}
+.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-weight:600}
+.aqua{fill:var(--aqua)}.honey{fill:var(--honey)}.red{fill:var(--red)}.muted{fill:var(--mute)}
+.outline{stroke:var(--edge);stroke-width:1.5;fill:var(--box)}
+.line{fill:none;stroke:var(--fine);stroke-width:1.5}
+</style>
+<defs>
+<pattern id="dots" width="16" height="16" x="0" y="0" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="var(--fine)"/></pattern>
+<linearGradient id="fade"><stop offset="0" stop-color="white" stop-opacity="0"/><stop offset=".6" stop-color="white"/></linearGradient>
+<mask id="grid"><rect x="340" y="0" width="524" height="171" fill="url(#fade)"/></mask>
+<radialGradient id="tone"><stop stop-color="var(--honey)" stop-opacity=".095"/><stop offset="1" stop-color="var(--honey)" stop-opacity="0"/></radialGradient>
+<clipPath id="inner"><rect x="1" y="1" width="862" height="169" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#inner)" stroke-linejoin="round" stroke-linecap="round">
+<rect width="864" height="171" fill="var(--paper)"/>
+<ellipse cx="710" cy="78.66" rx="312" ry="199" fill="url(#tone)"/>
+
+
+<text x="34" y="71" class="name">336<tspan dx="12" class="hook" letter-spacing="0">solved</tspan></text>
+<text x="300" y="71" class="name">82<tspan dx="12" class="hook" letter-spacing="0">days in a row</tspan></text>
+<text x="596" y="71" class="name">1,400<tspan dx="12" class="hook" letter-spacing="0">rating</tspan></text>
+<rect x="34" y="102" width="442.125" height="9" rx="4.5" fill="var(--aqua)"/>
+ <g transform="translate(34 145)"><circle cx="5" cy="-6.2" r="5" fill="var(--aqua)"/><text class="mono" x="22" y="0" font-size="23">189<tspan class="muted" dx="10">EASY</tspan></text></g><rect x="481.125" y="102" width="320.48214285714283" height="9" rx="4.5" fill="var(--honey)"/>
+ <g transform="translate(300 145)"><circle cx="5" cy="-6.2" r="5" fill="var(--honey)"/><text class="mono" x="22" y="0" font-size="23">137<tspan class="muted" dx="10">MEDIUM</tspan></text></g><rect x="806.6071428571429" y="102" width="23.392857142857142" height="9" rx="4.5" fill="var(--red)"/>
+ <g transform="translate(596 145)"><circle cx="5" cy="-6.2" r="5" fill="var(--red)"/><text class="mono" x="22" y="0" font-size="23">10<tspan class="muted" dx="10">HARD</tspan></text></g>
+</g>
+<rect x=".8" y=".8" width="862.4" height="169.4" rx="16" stroke="var(--edge)" stroke-width="1.6" fill="none"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="190" viewBox="0 0 864 190" role="img" aria-labelledby="title desc">
+<title id="title">Ledger Pro</title><desc id="desc">One transfer posts two entries. A retry cannot create another transfer.</desc>
+<style>
+:root{--ink:#f0f5fa;--body:#c4d0dd;--mute:#a2b0c4;--paper:#111722;--box:#182331;--edge:#334050;--fine:#465364;--aqua:#88efe7;--honey:#ffda88;--red:#ff967f;--shadow:#0a0d14}
+@media (prefers-color-scheme:light){
+:root{--ink:#191d32;--body:#38455b;--mute:#465873;--paper:#f6f8fc;--box:#ffffff;--edge:#c8d2e2;--fine:#95a6bb;--aqua:#05746e;--honey:#975b0b;--red:#bb4035;--shadow:#a5afbf}}
+text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--ink)}
+.name{font-weight:750;font-size:55px;letter-spacing:-2px}
+.hook{font-size:26px;font-weight:500;fill:var(--body);letter-spacing:-.4px}
+.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-weight:600}
+.aqua{fill:var(--aqua)}.honey{fill:var(--honey)}.red{fill:var(--red)}.muted{fill:var(--mute)}
+.outline{stroke:var(--edge);stroke-width:1.5;fill:var(--box)}
+.line{fill:none;stroke:var(--fine);stroke-width:1.5}
+</style>
+<defs>
+<pattern id="dots" width="16" height="16" x="0" y="0" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="var(--fine)"/></pattern>
+<linearGradient id="fade"><stop offset="0" stop-color="white" stop-opacity="0"/><stop offset=".6" stop-color="white"/></linearGradient>
+<mask id="grid"><rect x="340" y="0" width="524" height="190" fill="url(#fade)"/></mask>
+<radialGradient id="tone"><stop stop-color="var(--honey)" stop-opacity=".095"/><stop offset="1" stop-color="var(--honey)" stop-opacity="0"/></radialGradient>
+<clipPath id="inner"><rect x="1" y="1" width="862" height="188" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#inner)" stroke-linejoin="round" stroke-linecap="round">
+<rect width="864" height="190" fill="var(--paper)"/>
+<ellipse cx="710" cy="87.4" rx="312" ry="199" fill="url(#tone)"/>
+<rect x="340" y="0" width="524" height="190" fill="url(#dots)" mask="url(#grid)" opacity=".55"/>
+<g transform="translate(33 0)">
+<text class="mono honey" y="43" font-size="21" letter-spacing="1.4">02</text>
+<path d="M41 36h27" stroke="var(--honey)" stroke-width="1.8"/>
+<text class="mono honey" x="83" y="43" font-size="21" letter-spacing=".85">DOUBLE-ENTRY LEDGER</text>
+<text class="name" y="108">Ledger Pro</text>
+<text class="hook" y="151">One transfer, even on retry.</text></g><g transform="translate(475 29)">
+<path class="outline" d="M10 0H121Q131 0 131 10V83A7 7 0 0 0 131 97V133L120 127 109 133 98 127 87 133 76 127 65 133 54 127 43 133 32 127 21 133 10 127 0 133V97A7 7 0 0 0 0 83V10Q0 0 10 0Z"/>
+<text class="mono muted" x="65.5" y="30" text-anchor="middle" font-size="20" letter-spacing="1.2">DEBIT</text>
+<text class="mono honey" x="65.5" y="68" text-anchor="middle" font-size="35" letter-spacing="-1.5">−500</text>
+<path d="M12 90h107" class="line" stroke-dasharray="3 5"/>
+<path d="M20 106h53 M82 106h28 M20 114h29 M58 114h52" stroke="var(--fine)" stroke-width="2.1"/>
+</g><g transform="translate(697 29)">
+<path class="outline" d="M10 0H121Q131 0 131 10V83A7 7 0 0 0 131 97V133L120 127 109 133 98 127 87 133 76 127 65 133 54 127 43 133 32 127 21 133 10 127 0 133V97A7 7 0 0 0 0 83V10Q0 0 10 0Z"/>
+<text class="mono muted" x="65.5" y="30" text-anchor="middle" font-size="20" letter-spacing="1.2">CREDIT</text>
+<text class="mono aqua" x="65.5" y="68" text-anchor="middle" font-size="35" letter-spacing="-1.5">+500</text>
+<path d="M12 90h107" class="line" stroke-dasharray="3 5"/>
+<path d="M20 106h53 M82 106h28 M20 114h29 M58 114h52" stroke="var(--fine)" stroke-width="2.1"/>
+</g>
+<g fill="none" stroke="var(--honey)" stroke-width="2.4">
+<path d="M620 95h63m-10 -10 10 10-10 10"/></g>
+</g>
+<rect x=".8" y=".8" width="862.4" height="188.4" rx="16" stroke="var(--edge)" stroke-width="1.6" fill="none"/>
+</svg>
