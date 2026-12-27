@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="164" viewBox="0 0 680 164" role="img" aria-labelledby="title desc">
+<title id="title">Chaitanya More</title>
+<desc id="desc">Code brackets turn into the lenses of gold sunglasses. A fedora tips over the frames and a curl of cigar smoke becomes the first stroke of Chaitanya More’s signature.</desc>
+<style>
+  :root { color:#dfe6f1; --accent:#86f8f2; --gold:#ffd77a; --ink:#1a1630; --code:#86f8f2 }
+  @media (prefers-color-scheme:light) {
+    :root { color:#231d3a; --gold:#885215; --code:#077068; --ink:#251d40 }
+  }
+  .gold {stroke:var(--gold)}
+  .draw {stroke-dasharray:1.015 1.025;stroke-dashoffset:0;animation:write .5s linear backwards}
+  @keyframes write {from{stroke-dashoffset:1.023}to{stroke-dashoffset:0}}
+  .dot {animation:dot .45s 4.15s backwards}
+  @keyframes dot {
+    0% {transform:translateY(-16px) scale(0);opacity:0}
+    45% {transform:translateY(1.5px) scale(1.18);opacity:1}
+    75% {transform:translateY(-1px) scale(.94)}
+    100%{transform:none}
+  }
+  .travel {animation:travel 2.01s both}
+  @keyframes travel {
+    0%,70%{transform:translateX(254px);animation-timing-function:cubic-bezier(.68,0,.26,1)}
+    100%{transform:translateX(0)}
+  }
+  .tilt {transform:rotate(-6deg) scale(.91);animation:tilt 2.15s both}
+  @keyframes tilt {
+    0%,36%{transform:rotate(0)}
+    55%{transform:translateY(3px) rotate(-3deg)}
+    65%{transform:rotate(-7deg)}
+    76%{transform:rotate(1deg)}
+    91%{transform:rotate(-9deg) scale(.91)}
+    100%{transform:rotate(-6deg) scale(.91)}
+  }
+  .code {stroke:var(--accent);transform:translate(-31px,19px) scale(.75);animation:code 1.12s both}
+  @keyframes code {
+    0% {transform:translate(-10px,0) scale(.25);opacity:0;stroke:var(--code)}
+    28%{transform:translate(-22px,0) scale(1.08);opacity:1}
+    36%,56%{transform:translate(-21px,0) scale(1);stroke:var(--code)}
+    85%{transform:translate(-31px,19px) scale(.75);stroke:var(--accent)}
+    100%{transform:translate(-31px,19px) scale(.75)}
+  }
+  .slash {stroke:var(--code);opacity:0;animation:slash 1s both}
+  @keyframes slash {
+    0%,10%{transform:scale(.2);opacity:0}
+    31%,64%{transform:scale(1);opacity:1;stroke:var(--code)}
+    96%{transform:translateY(10px) rotate(72deg) scale(.42);opacity:1;stroke:var(--gold)}
+    100%{transform:translateY(10px) rotate(72deg) scale(.42);opacity:0;stroke:var(--gold)}
+  }
+  .tint{animation:in .30s .73s backwards}
+  .bridge{animation:in .13s .91s backwards}
+  @keyframes in {from{opacity:0} to{opacity:1}}
+  .hat{animation:tip 1.01s .79s backwards}
+  @keyframes tip{
+    0%{opacity:0;transform:translate(17px,-48px) rotate(23deg) scale(.66)}
+    26%{opacity:1;transform:translate(8px,-22px) rotate(12deg) scale(.96);animation-timing-function:cubic-bezier(.45,0,.95,.65)}
+    48%{transform:translate(0,4px) rotate(-4deg)}
+    69%{transform:translateY(-4px) rotate(2deg)}
+    86%{transform:translateY(1px) rotate(-1deg)}
+    100%{transform:none}
+  }
+  .shine{opacity:0;animation:shine 7.6s 5.48s linear infinite}
+  @keyframes shine{
+    0%{opacity:0;transform:translateX(-82px)}
+    1.25%,8%{opacity:1}
+    10%,100%{opacity:0;transform:translateX(90px)}
+  }
+  .cigar {animation:settle .51s 1.15s backwards}
+  @keyframes settle {
+    0%{opacity:0;transform:translate(35px,8px) rotate(13deg)}
+    63%{opacity:1;transform:translate(-2px,0) rotate(-3deg)}
+    100%{transform:none}
+  }
+  .ember {opacity:0;animation:burn 3.65s 1.57s ease-in-out infinite}
+  @keyframes burn {
+    0%{opacity:0;transform:scale(.48)}
+    12%{opacity:.85;transform:scale(1.05)}
+    48%{opacity:.14;transform:scale(.8)}
+    100%{opacity:0;transform:scale(.48)}
+  }
+  .first {opacity:0;stroke-dasharray:1 1.1;animation:ink .92s 2.01s linear both}
+  @keyframes ink {
+    0%{stroke-dashoffset:1.03;opacity:0}
+    12%{stroke-dashoffset:.82;opacity:.56}
+    50%{stroke-dashoffset:0;opacity:.88}
+    85%{stroke-dashoffset:-.74;opacity:.5}
+    100%{stroke-dashoffset:-1.02;opacity:0}
+  }
+  .wisp {stroke-dasharray:1 1.1;opacity:.44;animation:drift 3.65s 2.45s linear infinite backwards}
+  .faint {animation-delay:4.22s;stroke-width:1.28;opacity:0}
+  @keyframes drift {
+    0%{stroke-dashoffset:1.02;opacity:0;transform:translate(0,2px)}
+    15%{stroke-dashoffset:.75;opacity:.55}
+    47%{stroke-dashoffset:.11;opacity:.37;transform:translate(1px,-2px)}
+    76%{stroke-dashoffset:-.53;opacity:.24;transform:translate(3px,-6px)}
+    100%{stroke-dashoffset:-1.02;opacity:0;transform:translate(-3px,-13px)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important}
+  }
+</style>
+<defs>
+  <radialGradient id="heat">
+    <stop stop-color="#fff4a2"/><stop offset=".28" stop-color="#ff8c3f" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#ff4d1a" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2=".28" y2="1">
+    <stop stop-color="#2c6177"/><stop offset=".48" stop-color="#1e2d4b"/><stop offset="1" stop-color="#17152e"/>
+  </linearGradient>
+  <clipPath id="lenses"><path d="M-6 9 C-8 3 -22 2 -34 2 C-50 2 -58 3 -58 11 C-58 22 -54 35 -47 36 C-39 38 -23 38 -17 35 C-10 32 -7 18 -6 9 Z"/><path d="M-6 9 C-8 3 -22 2 -34 2 C-50 2 -58 3 -58 11 C-58 22 -54 35 -47 36 C-39 38 -23 38 -17 35 C-10 32 -7 18 -6 9 Z" transform="scale(-1 1)"/></clipPath>
+</defs>
+<g transform="translate(86 85)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.85" fill="none">
+  <g class="travel">
+    <g class="tilt">
+      <g class="gold">
+        <path class="bridge" d="M-6 10 Q0 7 6 10 M-7.4 17 Q0 13 7.4 17"/>
+        <g transform="scale(1 1)">
+          <path class="tint" d="M-6 9 C-8 3 -22 2 -34 2 C-50 2 -58 3 -58 11 C-58 22 -54 35 -47 36 C-39 38 -23 38 -17 35 C-10 32 -7 18 -6 9 Z" fill="url(#glass)" stroke="none"/>
+          <path class="draw gold" pathLength="1" style="animation-delay:0.85s;animation-duration:0.455s;animation-timing-function:ease-in-out" d="M-6 9 C-8 3 -22 2 -34 2 C-50 2 -58 3 -58 11 C-58 22 -54 35 -47 36 C-39 38 -23 38 -17 35 C-10 32 -7 18 -6 9 Z"/>
+        </g>
+        <g transform="scale(-1 1)">
+          <path class="tint" d="M-6 9 C-8 3 -22 2 -34 2 C-50 2 -58 3 -58 11 C-58 22 -54 35 -47 36 C-39 38 -23 38 -17 35 C-10 32 -7 18 -6 9 Z" fill="url(#glass)" stroke="none"/>
+          <path class="draw gold" pathLength="1" style="animation-delay:0.85s;animation-duration:0.455s;animation-timing-function:ease-in-out" d="M-6 9 C-8 3 -22 2 -34 2 C-50 2 -58 3 -58 11 C-58 22 -54 35 -47 36 C-39 38 -23 38 -17 35 C-10 32 -7 18 -6 9 Z"/>
+        </g>
+      </g>
+      <g stroke-width="3.6">
+        <path class="code" d="M7 -11 L-7 0 7 11"/>
+        <g transform="scale(-1 1)"><path class="code" d="M7 -11 L-7 0 7 11"/></g>
+        <path class="slash" d="M-5 15 L5 -15"/>
+      </g>
+      <g clip-path="url(#lenses)">
+        <g class="shine" fill="#edffff">
+          <path d="M-15 42 L3 -3 H12 L-6 42 Z" opacity=".48"/>
+          <path d="M-1 42 L17 -3 H20 L2 42 Z" opacity=".8"/>
+        </g>
+      </g>
+      <g class="hat gold" transform-origin="0 -4">
+        <path fill="var(--ink)" d="M-49 -17 Q-47 -29 -45 -48 C-44 -58 -39 -60 -29 -59 C-8 -56 13 -62 26 -61 Q38 -61 40 -47 L46 -17 Z"/>
+        <path d="M-33 -49 Q-11 -42 19 -53" stroke-width="2.1"/>
+        <path fill="var(--accent)" stroke="none" d="M-44 -28 Q-4 -24 41 -31 L42 -24 Q-1 -16 -45 -21 Z"/>
+        <path fill="var(--ink)" d="M-47 -21 C-55 -18 -76 -16 -77 -9 C-78 -2 -52 -5 -28 -6 C-7 -7 29 -5 53 -9 C77 -13 83 -24 70 -24 Q60 -24 45 -21 Q-2 -15 -47 -21 Z"/>
+        <path d="M9 -7 Q40 -10 54 -22" stroke-width="2.2"/>
+      </g>
+      <g transform="translate(0 56) rotate(-7)">
+        <g class="cigar">
+          <path class="gold" stroke-width="2.55" d="M-27 -8 Q-20 2 3 0"/>
+          <path class="gold" fill="#653b29" stroke-width="2.2" d="M5 -6.2 L71 -7 C76 -7 76 7 71 7 L5 6.2 C0 6.2 0 -6.2 5 -6.2Z"/>
+          <path class="gold" stroke-width="1.8" d="M16 -6 Q12 0 16 6 M22 -6 Q18 0 22 6 M62 -6 Q58 0 62 6"/>
+          <path stroke="#eab26e" opacity=".61" stroke-width="1.6" d="M28 -3 L51 -3"/>
+          <path fill="#ff6d35" stroke="#ffbe68" stroke-width="1.55" d="M71 -6.8 C66 -6.8 66 6.8 71 6.8 C76 6.8 76 -6.8 71 -6.8Z"/>
+          <g transform="translate(71 0)"><circle class="ember" r="14" fill="url(#heat)" stroke="none"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</g>
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.95">
+  <path class="first" pathLength="1" d="M155 118 C169 100 146 95 162 82 C174 72 193 84 211.4 67"/>
+  <path class="wisp" pathLength="1" d="M155 116 C169 102 145 93 158 80 C168 70 170 63 163 55"/>
+  <path class="wisp faint" pathLength="1" d="M155 116 C149 104 169 101 161 86 C155 74 164 69 164 64"/>
+</g>
+<g transform="translate(170 22) scale(.92 1)" fill="none" stroke="currentColor" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round">
+    <path class="draw " pathLength="1" style="animation-delay:2.47s;animation-duration:0.355s;animation-timing-function:cubic-bezier(.22,.09,.73,.98)" d="M 45 45 C 56 37 66 12 50 13 C 28 14 4 52 4 73 C 4 100 34 88 51 65"/>
+    <path class="draw " pathLength="1" style="animation-delay:2.818s;animation-duration:0.285s;animation-timing-function:linear" d="M51 65 C65 47 82 10 75 10 C66 10 53 56 42 88 C49 72 60 56 67 57 C76 58 54 88 68 88 Q75 88 84 73"/>
+    <path class="draw " pathLength="1" style="animation-delay:3.095s;animation-duration:0.198s;animation-timing-function:linear" d="M84 73 C92 60 103 54 108 62 C106 48 81 64 81 82 C81 97 101 81 110 59 C105 72 98 88 108 88 Q116 88 125 68"/>
+    <path class="draw " pathLength="1" style="animation-delay:3.285s;animation-duration:0.171s;animation-timing-function:linear" d="M125 68 L129 58 C124 72 114 88 126 88 C136 88 148 67 161 34 L146 73 Q137 102 164 74"/>
+    <path class="draw " pathLength="1" style="animation-delay:3.447s;animation-duration:0.19s;animation-timing-function:linear" d="M164 74 C172 61 184 53 188 62 C186 48 161 65 161 82 C161 97 182 80 190 59 C185 72 177 88 188 88 Q197 88 208 58"/>
+    <path class="draw " pathLength="1" style="animation-delay:3.631s;animation-duration:0.148s;animation-timing-function:linear" d="M208 58 L198 88 C209 66 218 56 224 58 C232 61 211 88 225 88 Q234 88 244 59"/>
+    <path class="draw " pathLength="1" style="animation-delay:3.769s;animation-duration:0.259s;animation-timing-function:linear" d="M244 59 C239 72 230 92 243 88 C251 86 264 66 267 58 C260 83 250 119 233 125 C216 130 230 105 253 94 C263 89 273 82 280 71"/>
+    <path class="draw " pathLength="1" style="animation-delay:4.018s;animation-duration:0.165s;animation-timing-function:ease-out" d="M280 71 C289 58 298 55 303 62 C301 48 276 65 276 82 C276 98 298 79 305 59 C298 78 289 100 318 80"/>
+    <path class="draw " pathLength="1" style="animation-delay:4.212s;animation-duration:0.101s;animation-timing-function:ease-out" d="M136 55 Q156 52 176 51"/>
+    <path class="draw " pathLength="1" style="animation-delay:4.37s;animation-duration:0.405s;animation-timing-function:cubic-bezier(.3,.09,.72,.98)" d="M333 87 C343 65 356 30 372 18 Q379 12 376 24 C370 45 361 68 362 83 C370 63 392 29 407 17 Q415 10 410 25 C401 49 377 104 403 84 Q410 79 416 69"/>
+    <path class="draw " pathLength="1" style="animation-delay:4.763s;animation-duration:0.163s;animation-timing-function:linear" d="M416 69 C421 61 426 57 432 58 C420 55 404 87 417 88 C433 90 445 55 434 58 C424 61 444 81 456 58"/>
+    <path class="draw " pathLength="1" style="animation-delay:4.922s;animation-duration:0.113s;animation-timing-function:linear" d="M456 58 L445 88 C452 72 461 57 469 57 C475 57 461 77 477 73"/>
+    <path class="draw " pathLength="1" style="animation-delay:5.028s;animation-duration:0.206s;animation-timing-function:cubic-bezier(.22,.08,.68,1)" d="M477 73 C499 69 498 52 487 59 C471 69 473 95 492 87 C509 80 519 68 534 69"/>
+    <g transform="translate(135,43)"><circle class="dot" r="2.95" stroke="none" fill="currentColor"/></g>
+  </g>
+</svg>
